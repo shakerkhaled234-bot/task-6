@@ -1,0 +1,61 @@
+/* style.css */
+body { font-family: 
+    sans-serif; 
+    margin: 0; 
+    background: #f4f4f4; }
+nav { background:
+     #333; 
+     color: white;
+      padding: 1rem; 
+      display: flex;
+       justify-content: space-between;
+        align-items: center; }
+.btn-nav { color: white; 
+    text-decoration: none;
+     border: 1px solid white;
+      padding: 5px 10px; }
+
+.controls { padding: 20px;
+     display: flex; 
+     gap: 10px; 
+     justify-content: center;
+      flex-wrap: wrap; }
+.products-grid { display: grid;
+     grid-template-columns:
+      repeat(auto-fill, minmax(250px, 1fr));
+       gap: 20px;
+        padding: 20px; }
+.card { background: white; 
+    padding: 15px; 
+    border-radius: 8px;
+     box-shadow: 0 2px 5px rgba(0,0,0,0.1); 
+     text-align: center; }
+.card img { max-width: 100%;
+     height: 200px; 
+     object-fit: cover; }
+
+form { display: flex; 
+    flex-direction: column;
+     gap: 10px; 
+     width: 300px;
+      margin: 20px auto; 
+      background: white;
+       padding: 20px;
+        border-radius: 8px; }
+table { width: 90%; 
+    margin: 20px auto;
+     border-collapse:
+      collapse; 
+      background: white; }
+th, td { padding: 10px;
+     text-align: center; }
+.slider-container { width: 100%;
+     height: 300px; 
+     overflow: hidden;
+      background: #ddd; 
+      position: relative; }
+.slider img { width: 100%; 
+    height: 100%; 
+    object-fit: cover;
+    display: none; }
+.slider img.active { display: block; }

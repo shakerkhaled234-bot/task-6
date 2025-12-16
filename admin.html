@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>لوحة التحكم</title>
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body>
+    <nav>
+        <h1>إدارة المنتجات</h1>
+        <a href="./index.html" class="btn-nav">العودة للمتجر</a>
+    </nav>
+
+    <section class="admin-container">
+        <form id="productForm">
+            <input type="hidden" id="editIndex">
+            <input type="text" id="pName" placeholder="اسم المنتج" required>
+            <input type="number" id="pPrice" placeholder="السعر" required>
+            <select id="pCategory">
+                <option value="electronics">إلكترونيات</option>
+                <option value="clothes">ملابس</option>
+            </select>
+            <input type="url" id="pImg" placeholder="رابط الصورة" required>
+            <button type="submit" id="submitBtn">إضافة منتج</button>
+        </form>
+
+        <table border="1">
+            <thead>
+                <tr>
+                    <th>الصورة</th>
+                    <th>الاسم</th>
+                    <th>الفئة</th>
+                    <th>السعر</th>
+                    <th>إجراءات</th>
+                </tr>
+            </thead>
+            <tbody id="adminTableBody"></tbody>
+        </table>
+    </section>
+
+    <script src="./assets/css/js/admin.js"></script>
+</body>
+</html>
